@@ -1,0 +1,224 @@
+/* Reset e fontes básicas */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fundo e centralização geral */
+body {
+    background: linear-gradient(135deg, #0b0b0b, #1a1a1a);
+    color: #FFD700;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* evita centralizar verticalmente o container */
+    min-height: 100vh;
+    overflow-x: hidden; /* impede rolagem lateral por causa da linha divisória */
+}
+
+/* Container principal dos elementos */
+.container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    flex-direction: column; /* primeiro os elementos de topo, depois os cards */
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* ----------------------- */
+/* --- SEÇÃO SUPERIOR --- */
+/* ----------------------- */
+
+.logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: linear-gradient(90deg, #fffef8, #FFA500);
+    border: 2px solid #fff0d4;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Nome da marca */
+.brand-name {
+    background: linear-gradient(90deg, #fffadc, #FFA500);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: clamp(30px, 2vw, 20px);
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Biografia curta */
+.bios {
+    background: linear-gradient(10deg, #eeeeee, #ffd586);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: clamp(15px, 2vw, 20px);
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Ícones sociais */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+}
+.social-icons-unit {
+    background: linear-gradient(0deg, #eeeeee, #FFA500);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-decoration: none;
+    transition: transform 0.2s;
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(20px, 2.5vw, 30px);
+}
+.social-icons-unit:hover {
+    transform: scale(1.1);
+}
+
+/* ----------------------- */
+/* --- SEPARADOR -------- */
+/* ----------------------- */
+
+.categoria {
+    text-align: center;
+    color: #fff;
+    font-size: 1.5rem;
+    margin-top: 10px;
+    font-weight: bold;
+    width: 100%;
+}
+
+/* Linha divisória entre cabeçalho e produtos */
+.divisor {
+    border: none;
+    border-top: 2px solid #FFD700;
+    width: 90%;
+    max-width: 1000px;
+    margin: 10px auto 20px auto;
+}
+
+/* ----------------------- */
+/* --- CARDS DE PRODUTO -- */
+/* ----------------------- */
+
+/* Grid dos cards */
+.container .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* garante responsividade */
+    gap: 20px;
+    width: 100%;
+}
+
+/* Cada card individual */
+.product-card {
+    background: rgba(0, 0, 0, 0.45);
+    border-radius: 12px;
+    border: 2px solid #f3e7a1;
+    box-shadow: 0 4px 10px rgba(255, 215, 0, 0.1);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    transition: all 0.3s ease;
+}
+.product-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 15px rgba(255, 217, 0, 0.35);
+    border-color: #ffef99;
+}
+
+/* Imagem do produto */
+.product-image {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+/* Nome do produto */
+.product-name {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 5px 0;
+    text-align: center;
+}
+
+/* Seletor de cores */
+.color-options {
+    display: flex;
+    gap: 8px;
+    margin: 10px 0;
+    justify-content: center;
+}
+.color-circle {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid #ddd;
+    transition: transform 0.2s;
+}
+.color-circle:hover {
+    transform: scale(1.1);
+    border-color: #FFD700;
+}
+
+/* Botão de produto */
+.product-link {
+    background-color: #ffd900;
+    color: #121212;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 10px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.3s;
+    margin-top: auto; /* empurra para o fim do card */
+}
+.product-link:hover {
+    background-color: #fcfcfc;
+    color: #000000;
+    transform: scale(1.05);
+}
+
+/* ----------------------- */
+/* --- RESPONSIVIDADE ---- */
+/* ----------------------- */
+
+/* Corrige valores incorretos do seu código anterior (50px e 10px) */
+@media (max-width: 768px) {
+    .container .product-grid {
+        grid-template-columns: repeat(2, 1fr); /* dois cards por linha no celular */
+    }
+}
+@media (max-width: 480px) {
+    .container .product-grid {
+        grid-template-columns: 1fr; /* um por linha em telas muito pequenas */
+    }
+}
