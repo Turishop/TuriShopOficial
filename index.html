@@ -39,9 +39,16 @@
         <a href="https://mercadolivre.com/sec/1LQW8vN" class="product-link"><i class="fas fa-shopping-bag"></i> Ver Produto</a>
     </div>
     </div>
-    
+    <div class="product-card">
+        <img id="Cat-img" src="https://http2.mlstatic.com/D_NQ_NP_822035-MLU77963391641_072024-O.webp" alt="Difusor blaster" class="Cat-image">
+        <h3 class="product-name">Bola automatica para gatos!</h3>
+        
+        
+        <a href="https://mercadolivre.com/sec/2JDmsw7" class="product-link"><i class="fas fa-shopping-bag"></i> Ver Produto</a>
+    </div>
 
 </div>
+    
 
 <script>
 function iniciarSlide(idImagem, imagens, intervalo = 4000) {
@@ -84,13 +91,18 @@ const DifusorImgs = [
 ];
 
 // Produto 2: Sapato (exemplo)
-
+const CatImgs = [
+    "https://http2.mlstatic.com/D_NQ_NP_822035-MLU77963391641_072024-O.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_831166-CBT83525876947_042025-O-umidificador-com-luz-umidificador-com-difusor-de-oleo-umidif.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_616607-CBT83525916461_042025-O-umidificador-com-luz-umidificador-com-difusor-de-oleo-umidif.webp"
+];
 // Inicia slides automáticos e salva as funções para troca manual
 const trocarDifusor = iniciarSlide("Difusor-img", DifusorImgs);
-const trocarSapato = iniciarSlide("sapato-img", sapatoImgs);
+const trocarCat = iniciarSlide("Cat-img", CatImgs);
 const trocarCamisaSatorugojo = iniciarSlide("CamisaSatorugojo-img", CamisaSatorugojoImgs);
 </script>
 
 </body>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </html>
+
